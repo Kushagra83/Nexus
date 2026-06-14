@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #F8FAFC;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-text-primary: #0F172A;
+  --color-brand-text-secondary: #475569;
+  --color-brand-border: #E2E8F0;
+  --color-brand-accent: #2563EB;
+  --color-brand-accent-hover: #1D4ED8;
+  --color-brand-success: #16A34A;
+  --color-brand-warning: #EA580C;
+  --color-brand-error: #DC2626;
+}
+
+body {
+  @apply bg-[#F8FAFC] text-[#0F172A] font-sans antialiased m-0 p-0;
+  min-height: 100vh;
+}
+
+/* Minimal Flat Components */
+.card-surface {
+  @apply bg-[#FFFFFF] border border-[#E2E8F0] rounded-xl overflow-hidden;
+}
+
+.input-field {
+  @apply w-full bg-[#FFFFFF] border border-[#E2E8F0] rounded-lg py-2.5 px-3 text-[#0F172A] placeholder-[#475569] focus:outline-none focus:border-[#2563EB] focus:ring-1 focus:ring-[#2563EB] transition-colors shadow-sm;
+}
+
+.btn-primary {
+  @apply bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-medium py-2 px-4 rounded-lg transition-colors flex items-center justify-center gap-2;
+}
+
+.btn-secondary {
+  @apply bg-white hover:bg-[#F8FAFC] text-[#0F172A] border border-[#E2E8F0] font-medium py-2 px-4 rounded-lg transition-colors flex items-center justify-center gap-2;
+}
+
+.btn-disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+/* Spinner for Loading State */
+.spinner {
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
